@@ -1,7 +1,7 @@
 import React from 'react';
 import { View, Text, StyleSheet, ScrollView } from 'react-native';
-import { ScreenWrapper } from '../shared/ui/ScreenWrapper';
-import { useTheme } from '../core/theme/ThemeContext';
+import { ScreenWrapper } from '../../shared/ui/ScreenWrapper';
+import { useTheme } from '../../core/theme/ThemeContext';
 
 interface Notification {
   id: string;

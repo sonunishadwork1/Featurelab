@@ -7,8 +7,8 @@ import {
   TouchableOpacity,
   Switch,
 } from 'react-native';
-import { ScreenWrapper } from '../shared/ui/ScreenWrapper';
-import { useTheme } from '../core/theme/ThemeContext';
+import { ScreenWrapper } from '../../shared/ui/ScreenWrapper';
+import { useTheme } from '../../core/theme/ThemeContext';
 
 interface SettingItem {
   id: string;

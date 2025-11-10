@@ -11,6 +11,7 @@ export interface ThemeColors {
   notification: string;
   primary: string;
   primaryLight: string;
+  primaryDisabled: string;
   success: string;
   warning: string;
   error: string;
@@ -18,6 +19,7 @@ export interface ThemeColors {
   shadow: string;
   tabBarActive: string;
   tabBarInactive: string;
+  inputBackground: string;
 }
 
 interface ThemeContextType {
@@ -38,6 +40,7 @@ const lightTheme: ThemeColors = {
   notification: '#FF3B30',
   primary: '#007AFF',
   primaryLight: '#5AC8FA',
+  primaryDisabled: '#C7C7CD',
   success: '#34C759',
   warning: '#FF9500',
   error: '#FF3B30',
@@ -45,6 +48,7 @@ const lightTheme: ThemeColors = {
   shadow: '#00000020',
   tabBarActive: '#007AFF',
   tabBarInactive: '#8E8E93',
+  inputBackground: '#F5F5F5',
 };
 
 const darkTheme: ThemeColors = {
@@ -57,6 +61,7 @@ const darkTheme: ThemeColors = {
   notification: '#FF453A',
   primary: '#0A84FF',
   primaryLight: '#64D2FF',
+  primaryDisabled: '#4A4A4A',
   success: '#30D158',
   warning: '#FF9F0A',
   error: '#FF453A',
@@ -64,6 +69,7 @@ const darkTheme: ThemeColors = {
   shadow: '#FFFFFF20',
   tabBarActive: '#0A84FF',
   tabBarInactive: '#8E8E93',
+  inputBackground: '#1C1C1E',
 };
 
 const ThemeContext = createContext<ThemeContextType | undefined>(undefined);

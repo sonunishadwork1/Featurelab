@@ -9,9 +9,9 @@ import {
 } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import { StackNavigationProp } from '@react-navigation/stack';
-import { RootStackParamList } from '../core/navigation/types';
-import { ScreenWrapper } from '../shared/ui/ScreenWrapper';
-import { useTheme } from '../core/theme/ThemeContext';
+import { RootStackParamList } from '../../core/navigation/types';
+import { ScreenWrapper } from '../../shared/ui/ScreenWrapper';
+import { useTheme } from '../../core/theme/ThemeContext';
 
 type GreetingScreenNavigationProp = StackNavigationProp<
   RootStackParamList,
@@ -41,7 +41,7 @@ export const GreetingScreen: React.FC = () => {
   const welcomeScale = useRef(new Animated.Value(0.5)).current;
 
   const [randomQuote] = useState(
-    GREETING_QUOTES[Math.floor(Math.random() * GREETING_QUOTES.length)]
+    GREETING_QUOTES[Math.floor(Math.random() * GREETING_QUOTES.length)],
   );
 
   useEffect(() => {
@@ -85,7 +85,7 @@ export const GreetingScreen: React.FC = () => {
   }, [welcomeOpacity, welcomeScale, quoteOpacity, buttonOpacity]);
 
   const handleGoToHome = () => {
-    navigation.replace('MainTabs');
+    navigation.replace('Authnav', { screen: 'Intro' });
   };
 
   return (
@@ -106,7 +106,7 @@ export const GreetingScreen: React.FC = () => {
           ]}
         >
           <Text style={[styles.welcomeText, { color: colors.text }]}>
-            Welcome
+            {`Welcome\nto the\nFeatureLab`}
           </Text>
         </Animated.View>
 
@@ -122,7 +122,7 @@ export const GreetingScreen: React.FC = () => {
               style={[styles.button, { backgroundColor: colors.primary }]}
               onPress={handleGoToHome}
               activeOpacity={0.8}
-              accessibilityLabel="Go to Home"
+              accessibilityLabel="Go to Next screen"
               accessibilityRole="button"
             >
               <Text style={styles.buttonText}>Go to Home</Text>
